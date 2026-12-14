@@ -1,11 +1,10 @@
 # Mohamed Fadhih — Cybersecurity Portfolio
 
-> Cybersecurity Analyst | SOC & Cloud Security (early career) | Melbourne, Australia
+> Junior SOC Analyst | Sentinel, Splunk & AWS Security | Melbourne, Australia
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-38bdf8)](https://cybersecurity-portfolio-drab.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5)](https://www.linkedin.com/in/fadhih)
 [![GitHub](https://img.shields.io/badge/GitHub-mdfadhih-181717)](https://github.com/mdfadhih)
-[![Work Rights](https://img.shields.io/badge/Work_Rights-485_Visa_Feb_2028-34d399)]()
 
 ---
 
@@ -80,6 +79,6 @@ Small Python web vulnerability scanner implementing 5 OWASP-related checks. Gene
 
 ## Contact
 
-📍 Melbourne, Australia · Full Work Rights (485 Visa, valid Feb 2028)
+📍 Melbourne, Australia · Full Work Rights
 📩 mdfadhih377@gmail.com
 💼 Open to: SOC Analyst · Security Analyst · Cloud Security roles
