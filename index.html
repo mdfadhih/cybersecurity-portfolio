@@ -214,7 +214,7 @@ footer p{font-family:var(--mono);font-size:10px;color:var(--dim);letter-spacing:
     <div class="t-line">&nbsp;</div>
     <div class="t-line"><span class="p">$</span> <span class="c">cat highlights.txt</span></div>
     <div class="t-line"><span class="h">500+ alerts triaged a month · 23 AWS misconfigurations remediated</span></div>
-    <div class="t-line"><span class="h">1,195 Wazuh alerts · Level 12 Critical detected · 3 projects on GitHub</span></div>
+    <div class="t-line"><span class="h">1,195 Wazuh alerts · Level 12 Critical detected · 4 projects on GitHub</span></div>
     <div class="t-line"><span class="p">$ </span><span class="cursor"></span></div>
   </div>
 
@@ -222,7 +222,7 @@ footer p{font-family:var(--mono);font-size:10px;color:var(--dim);letter-spacing:
     <div class="metric"><span class="n">500+</span><div class="l">alerts triaged/month</div></div>
     <div class="metric"><span class="n">1,195</span><div class="l">Wazuh alerts generated (lab)</div></div>
     <div class="metric"><span class="n">23</span><div class="l">AWS misconfigs remediated</div></div>
-    <div class="metric"><span class="n">3</span><div class="l">projects on GitHub</div></div>
+    <div class="metric"><span class="n">4</span><div class="l">projects on GitHub</div></div>
   </div>
 </div>
 </div>
@@ -330,7 +330,31 @@ footer p{font-family:var(--mono);font-size:10px;color:var(--dim);letter-spacing:
     </div>
 
     <div class="card">
-      <div class="card-num">04 / DIGITAL FORENSICS</div>
+      <div class="card-num">04 / CLOUD SECURITY</div>
+      <span class="badge b-soc">◆ Terraform + AWS</span>
+      <h3>Secure AWS Baseline — Terraform &amp; CI/CD</h3>
+      <p>Security baseline for an AWS account defined entirely in Terraform and deployed through a GitHub Actions pipeline. Enables encrypted audit logging with CloudTrail, GuardDuty threat detection, IAM Access Analyzer and an MFA-protected least-privilege role. The pipeline is treated as a security control. Deployed to a live account, verified, then torn down with an approval-gated destroy workflow.</p>
+      <div class="impact">
+        <div class="il">PIPELINE CONTROLS</div>
+        <p>GitHub OIDC, no stored keys · Separate plan and apply roles · Checkov scan fails the build · Manual approval before apply</p>
+      </div>
+      <div class="tags">
+        <span class="tag">Terraform</span>
+        <span class="tag">AWS</span>
+        <span class="tag">CloudTrail</span>
+        <span class="tag">GuardDuty</span>
+        <span class="tag">IAM Access Analyzer</span>
+        <span class="tag">KMS</span>
+        <span class="tag">GitHub Actions</span>
+        <span class="tag">Checkov</span>
+      </div>
+      <div class="card-links">
+        <a href="https://github.com/mdfadhih/secure-aws-baseline" target="_blank" class="clink">⌥ GitHub →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-num">05 / DIGITAL FORENSICS</div>
       <span class="badge b-lab">◇ Monash FIT5223 · 2024</span>
       <h3>Disk, Network &amp; Memory Forensics Investigations</h3>
       <p>Three hands-on investigations in Monash's IT Forensics unit, each on a separate evidence set. Recovered account, registry and browser artefacts from a Windows disk image and verified evidence with MD5, SHA-1 and SHA-256 hashes. Analysed a packet capture of a web-server attack, and analysed a Windows 11 memory dump to identify two malware infections, their reverse-shell servers and a malicious network share.</p>
