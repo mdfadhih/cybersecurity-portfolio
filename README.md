@@ -52,6 +52,16 @@ Small Python web vulnerability scanner implementing 5 OWASP-related checks. Gene
 
 ---
 
+### Project 4 — Digital Forensics Investigations (Monash FIT5223, 2024)
+
+> Disk forensics · Network forensics · Memory analysis · Evidence hashing
+
+Three investigations, each on a separate evidence set: recovered account, registry and browser artefacts from a Windows disk image and verified evidence with MD5, SHA-1 and SHA-256 hashes; analysed a packet capture of a web-server attack; and analysed a Windows 11 memory dump to identify two malware infections, their reverse-shell servers and a malicious network share.
+
+University coursework. Evidence files and solutions are not published.
+
+---
+
 ## Certifications
 
 - 🎓 Master of Cybersecurity — Monash University (Group of Eight)
@@ -62,6 +72,10 @@ Small Python web vulnerability scanner implementing 5 OWASP-related checks. Gene
 ---
 
 ## Experience
+
+**Independent Contractor, AI Project Work — Mercor** _(Jul 2026–present, remote, project-based)_
+- Software Engineering Expert, Coding Agent Evaluation (Nov 2026–present): compare AI coding agents side by side on software engineering tasks, documenting behaviour and writing evidence-based comparisons
+- Generalist Expert (Jul–Nov 2026): contributed to AI-related project work for a Mercor client
 
 **Cloud & Security Operations Intern — Digillium** _(Sep–Dec 2025)_
 - Triaged 500+ security alerts a month in Microsoft Sentinel and Splunk, escalating those needing action with documented findings
