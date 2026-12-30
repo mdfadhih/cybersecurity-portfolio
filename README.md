@@ -52,7 +52,17 @@ Small Python web vulnerability scanner implementing 5 OWASP-related checks. Gene
 
 ---
 
-### Project 4 — Digital Forensics Investigations (Monash FIT5223, 2024)
+### Project 4 — Secure AWS Baseline (Terraform and CI/CD)
+
+> Terraform · AWS · CloudTrail · GuardDuty · IAM Access Analyzer · GitHub Actions · Checkov
+
+A security baseline for an AWS account defined entirely in Terraform and deployed through a GitHub Actions pipeline: KMS-encrypted CloudTrail, GuardDuty, IAM Access Analyzer and an MFA-protected least-privilege role. The pipeline uses GitHub OIDC instead of stored keys, separate plan and apply roles, a Checkov scan that fails the build, and manual approval before apply. Deployed to a live account, verified, then torn down.
+
+→ [GitHub](https://github.com/mdfadhih/secure-aws-baseline)
+
+---
+
+### Project 5 — Digital Forensics Investigations (Monash FIT5223, 2024)
 
 > Disk forensics · Network forensics · Memory analysis · Evidence hashing
 
